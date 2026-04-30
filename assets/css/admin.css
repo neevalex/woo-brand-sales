@@ -1,0 +1,69 @@
+.bsa-wrap {
+    max-width: 1200px;
+}
+
+.bsa-filter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    align-items: end;
+    margin: 16px 0 20px;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+}
+
+.bsa-filter-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+#bsa-statuses {
+    min-width: 220px;
+}
+
+#bsa-export-csv {
+    margin-left: 6px;
+}
+
+.bsa-filter-row label {
+    font-weight: 600;
+}
+
+.bsa-charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.bsa-card {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    padding: 14px;
+}
+
+.bsa-card canvas {
+    width: 100% !important;
+    min-height: 280px;
+    max-height: 800px;
+}
+
+.bsa-status {
+    min-height: 22px;
+    font-size: 13px;
+}
+
+.bsa-status.bsa-error {
+    color: #b32d2e;
+    font-weight: 600;
+}
+
+@media (max-width: 980px) {
+    .bsa-charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
