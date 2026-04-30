@@ -31,10 +31,3 @@ WordPress plugin that adds an admin dashboard page to show WooCommerce sales gra
 1. Copy `woo-brand-sales` folder into `wp-content/plugins/`
 2. Activate **Brand Sales Analytics for WooCommerce** in WordPress admin
 3. Open **Brand Sales** menu in admin
-
-## Notes
-
-- Default statuses are `processing` and `completed`, but you can choose any statuses.
-- When comparison is enabled, charts show current and previous-period datasets.
-- CSV export includes current metrics and previous-period deltas (if comparison is enabled).
-- If no `product_brand` taxonomy exists, the page will show an error response from AJAX.
